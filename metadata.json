@@ -1,0 +1,5 @@
+{
+  "name": "DocuStruct AI",
+  "description": "An advanced document reconstruction tool that converts PDFs and images into structured, clean spreadsheet data using Gemini 3.",
+  "requestFramePermissions": []
+}
